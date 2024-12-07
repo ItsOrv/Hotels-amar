@@ -1,0 +1,1 @@
+# Automatic Random Statistics Registration
