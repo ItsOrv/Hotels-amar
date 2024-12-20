@@ -4,3 +4,5 @@ from selenium.webdriver.chrome.options import Options
 CHROMEDRIVER_PATH = "/usr/bin/chromedriver"
 CHROMIUM_PATH = "/usr/bin/google-chrome-stable"
 
+chrome_options = Options()
+chrome_options.binary_location = CHROMIUM_PATH
