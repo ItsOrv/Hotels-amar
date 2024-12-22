@@ -6,3 +6,4 @@ CHROMIUM_PATH = "/usr/bin/google-chrome-stable"
 
 chrome_options = Options()
 chrome_options.binary_location = CHROMIUM_PATH
+chrome_options.add_experimental_option("detach", True)
