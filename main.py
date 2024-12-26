@@ -10,3 +10,4 @@ chrome_options.add_experimental_option("detach", True)
 
 driver = webdriver.Chrome(executable_path=CHROMEDRIVER_PATH, options=chrome_options)
 
+driver.get('https://myst.mcth.ir/login.aspx')
