@@ -13,3 +13,4 @@ driver = webdriver.Chrome(executable_path=CHROMEDRIVER_PATH, options=chrome_opti
 
 driver.get('https://myst.mcth.ir/login.aspx')
 
+login.login_to_site(driver)
