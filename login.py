@@ -23,3 +23,5 @@ def login_to_site(driver):
         EC.presence_of_element_located((By.XPATH, '/html/body/form/div[3]/div[2]/div/div[4]/div/div[3]/div[2]/div/div/div[5]/input')))
     submit_button.click()
 
+    time.sleep(6)
+
