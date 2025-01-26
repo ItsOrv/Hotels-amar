@@ -25,3 +25,4 @@ def login_to_site(driver):
 
     time.sleep(6)
 
+    code_input = input('Input code: ')
