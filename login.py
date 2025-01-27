@@ -26,3 +26,4 @@ def login_to_site(driver):
     time.sleep(6)
 
     code_input = input('Input code: ')
+    code_input_field = WebDriverWait(driver, 10).until(
