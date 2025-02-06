@@ -3,6 +3,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 import time
 
+def login_to_site(driver):
+    try:
 
 def login_to_site(driver):
     email_input = input('Input email: ')
