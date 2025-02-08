@@ -5,6 +5,7 @@ import time
 
 def login_to_site(driver):
     try:
+        # Email
 
 def login_to_site(driver):
     email_input = input('Input email: ')
