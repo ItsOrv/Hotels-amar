@@ -12,7 +12,7 @@ def login_to_site(driver):
         email_input_field.send_keys(email_input)
 
         # Number
-    email_input = input('Input email: ')
+        number_input = input('Input number: ')
     email_input_field = WebDriverWait(driver, 10).until(
         EC.presence_of_element_located((By.XPATH, '/html/body/form/div[3]/div[2]/div/div[4]/div/div[3]/div[2]/div/div/div[1]/input')))
     email_input_field.send_keys(email_input)
