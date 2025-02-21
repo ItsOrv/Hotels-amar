@@ -20,7 +20,7 @@ def login_to_site(driver):
         # Captcha
         captcha_input = input('Input captcha: ')
         captcha_input_field = WebDriverWait(driver, 10).until(
-    number_input_field.send_keys(number_input)
+            EC.presence_of_element_located((By.XPATH, '/html/body/form/div[3]/div[2]/div/div[4]/div/div[3]/div[2]/div/div/div[3]/input')))
 
     captcha_input = input('Input captcha: ')
     captcha_input_field = WebDriverWait(driver, 10).until(
