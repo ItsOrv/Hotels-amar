@@ -27,7 +27,6 @@ def login_to_site(driver):
         submit_button.click()
 
         time.sleep(6)
-    submit_button.click()
 
     time.sleep(6)
 
