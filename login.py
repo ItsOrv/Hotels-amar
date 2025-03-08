@@ -30,6 +30,7 @@ def login_to_site(driver):
 
         # Code
         code_input = input('Input code: ')
+        code_input_field = WebDriverWait(driver, 10).until(
 
     code_input = input('Input code: ')
     code_input_field = WebDriverWait(driver, 10).until(
