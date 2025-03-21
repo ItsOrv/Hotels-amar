@@ -40,6 +40,5 @@ def login_to_site(driver):
         time.sleep(6)
     except Exception as e:
         raise Exception(f"Login failed: {e}")
-    login_button.click()
 
-    time.sleep(6)
+def open_amar_page(driver):
