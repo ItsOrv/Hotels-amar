@@ -42,3 +42,4 @@ def login_to_site(driver):
         raise Exception(f"Login failed: {e}")
 
 def open_amar_page(driver):
+    try:
