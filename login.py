@@ -46,3 +46,5 @@ def open_amar_page(driver):
         # amar page
         driver.execute_script("window.open('https://myst.mcth.ir/eghamat_amar_daily.aspx', '_blank')")
         driver.switch_to.window(driver.window_handles[-1])
+        driver.execute_script("window.history.go(0)")
+        time.sleep(6)
