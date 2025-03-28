@@ -48,3 +48,4 @@ def open_amar_page(driver):
         driver.switch_to.window(driver.window_handles[-1])
         driver.execute_script("window.history.go(0)")
         time.sleep(6)
+    except Exception as e:
