@@ -49,3 +49,4 @@ def open_amar_page(driver):
         driver.execute_script("window.history.go(0)")
         time.sleep(6)
     except Exception as e:
+        raise Exception(f"Going to amar page failed: {e}")
