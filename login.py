@@ -50,3 +50,4 @@ def open_amar_page(driver):
         time.sleep(6)
     except Exception as e:
         raise Exception(f"Going to amar page failed: {e}")
+
