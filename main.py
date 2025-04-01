@@ -3,7 +3,7 @@ from selenium.webdriver.chrome.options import Options
 import config
 import login
 
-CHROMEDRIVER_PATH = "/usr/bin/chromedriver"
+def main():
 CHROMIUM_PATH = "/usr/bin/google-chrome-stable"
 
 chrome_options = Options()
