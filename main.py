@@ -4,7 +4,8 @@ import config
 import login
 
 def main():
-CHROMIUM_PATH = "/usr/bin/google-chrome-stable"
+    chrome_options = Options()
+    chrome_options.binary_location = config.CHROMIUM_PATH
 
 chrome_options = Options()
 chrome_options.binary_location = CHROMIUM_PATH
