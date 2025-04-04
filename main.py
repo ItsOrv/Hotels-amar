@@ -6,6 +6,7 @@ import login
 def main():
     chrome_options = Options()
     chrome_options.binary_location = config.CHROMIUM_PATH
+    chrome_options.add_experimental_option("detach", True)
 
 chrome_options = Options()
 chrome_options.binary_location = CHROMIUM_PATH
