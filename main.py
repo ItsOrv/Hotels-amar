@@ -9,8 +9,6 @@ def main():
     chrome_options.add_experimental_option("detach", True)
 
     driver = webdriver.Chrome(executable_path=config.CHROMEDRIVER_PATH, options=chrome_options)
-chrome_options.binary_location = CHROMIUM_PATH
-chrome_options.add_experimental_option("detach", True)
 
 driver = webdriver.Chrome(executable_path=CHROMEDRIVER_PATH, options=chrome_options)
 
