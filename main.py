@@ -10,7 +10,7 @@ def main():
 
     driver = webdriver.Chrome(executable_path=config.CHROMEDRIVER_PATH, options=chrome_options)
 
-driver = webdriver.Chrome(executable_path=CHROMEDRIVER_PATH, options=chrome_options)
+    driver.get('https://myst.mcth.ir/login.aspx')
 
 driver.get('https://myst.mcth.ir/login.aspx')
 
