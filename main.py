@@ -12,6 +12,7 @@ def main():
 
     driver.get('https://myst.mcth.ir/login.aspx')
 
-driver.get('https://myst.mcth.ir/login.aspx')
+    login.login_to_site(driver)
+    login.open_amar_page(driver)
 
 login.login_to_site(driver)
