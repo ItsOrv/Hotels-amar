@@ -15,4 +15,4 @@ def main():
     login.login_to_site(driver)
     login.open_amar_page(driver)
 
-login.login_to_site(driver)
+if __name__ == "__main__":
