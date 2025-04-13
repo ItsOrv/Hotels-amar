@@ -16,3 +16,4 @@ def main():
     login.open_amar_page(driver)
 
 if __name__ == "__main__":
+    main()
