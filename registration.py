@@ -4,3 +4,4 @@ from selenium.webdriver.support.ui import WebDriverWait
 import time
 
 
+def register_amar(driver):
