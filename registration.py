@@ -7,3 +7,4 @@ import time
 def register_amar(driver):
     count = 0
     while True:
+        wait = WebDriverWait(driver, 10)
