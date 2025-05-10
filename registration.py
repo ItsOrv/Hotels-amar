@@ -4,6 +4,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 import time
 import algorithms
 
+DATE_FILE = "date.txt"
 
 
 def register_amar(driver):
