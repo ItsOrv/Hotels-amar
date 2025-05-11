@@ -13,5 +13,7 @@ def register_amar(driver):
         wait = WebDriverWait(driver, 10)
         element = wait.until(EC.element_to_be_clickable((By.ID, "ctl00_ContentPlaceHolder1_lnk_register")))
         element.click()
+
+        with open(DATE_FILE) as file:
         count += 1
         time.sleep(2)
