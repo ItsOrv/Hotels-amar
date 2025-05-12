@@ -15,5 +15,6 @@ def register_amar(driver):
         element.click()
 
         with open(DATE_FILE) as file:
+            lines = file.readlines()
         count += 1
         time.sleep(2)
