@@ -16,5 +16,7 @@ def register_amar(driver):
 
         with open(DATE_FILE) as file:
             lines = file.readlines()
+            if count < len(lines):
+                line = lines[count].strip()
         count += 1
         time.sleep(2)
