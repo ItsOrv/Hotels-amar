@@ -19,5 +19,6 @@ def register_amar(driver):
             if count < len(lines):
                 line = lines[count].strip()
             else:
+                break
         count += 1
         time.sleep(2)
