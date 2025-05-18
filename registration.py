@@ -20,5 +20,7 @@ def register_amar(driver):
                 line = lines[count].strip()
             else:
                 break
+
+        eghamat_random, vorod_random, khoroj_random, otagh_random = algorithms.random_numbers(
         count += 1
         time.sleep(2)
