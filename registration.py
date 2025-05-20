@@ -22,5 +22,6 @@ def register_amar(driver):
                 break
 
         eghamat_random, vorod_random, khoroj_random, otagh_random = algorithms.random_numbers(
+            eghamat_min=1, eghamat_max=10,
         count += 1
         time.sleep(2)
