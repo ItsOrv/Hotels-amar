@@ -26,5 +26,7 @@ def register_amar(driver):
             vorod_min=1, vorod_max=5,
             khoroj_min=2, khoroj_max=7,
             otagh_min=3, otagh_max=9,
+        )
+
         count += 1
         time.sleep(2)
