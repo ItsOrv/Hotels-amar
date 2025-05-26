@@ -28,5 +28,6 @@ def register_amar(driver):
             otagh_min=3, otagh_max=9,
         )
 
+        input_element_1 = wait.until(EC.visibility_of_element_located((By.XPATH, '/html/body/form/div[3]/div/div/div[9]/div[2]/div[3]/div/div[1]/div/div[3]/div[1]/div/div[4]/div[1]/input')))
         count += 1
         time.sleep(2)
