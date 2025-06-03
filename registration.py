@@ -36,5 +36,7 @@ def register_amar(driver):
         input_element.clear()
         input_element.send_keys(line)
         time.sleep(2)
+
+        submit_element = wait.until(EC.element_to_be_clickable((By.XPATH, '/html/body/form/div[3]/div/div/div[9]/div[2]/div[3]/div/div[1]/div/div[3]/div[3]/input[1]')))
         count += 1
         time.sleep(2)
