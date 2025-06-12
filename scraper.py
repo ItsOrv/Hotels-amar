@@ -1,2 +1,3 @@
 def choose_date_file(driver):
     choice = input("Use existing date.txt file? (y/n) ").strip().lower()
+    if choice == "y":
