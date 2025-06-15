@@ -3,3 +3,4 @@ def choose_date_file(driver):
     if choice == "y":
         return
     elif choice == "n":
+        return
