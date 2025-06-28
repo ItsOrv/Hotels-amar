@@ -1,7 +1,9 @@
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
+import algorithms
 import config
 import login
+import scraper
 
 def main():
     chrome_options = Options()
