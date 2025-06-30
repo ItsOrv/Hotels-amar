@@ -4,6 +4,7 @@ import algorithms
 import config
 import login
 import scraper
+import registration
 
 def main():
     chrome_options = Options()
