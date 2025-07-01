@@ -7,10 +7,12 @@ import scraper
 import registration
 
 def main():
+    # تنظیمات مرورگر
     chrome_options = Options()
     chrome_options.binary_location = config.CHROMIUM_PATH
     chrome_options.add_experimental_option("detach", True)
 
+    # ایجاد WebDriver
     driver = webdriver.Chrome(executable_path=config.CHROMEDRIVER_PATH, options=chrome_options)
 
     driver.get('https://myst.mcth.ir/login.aspx')
