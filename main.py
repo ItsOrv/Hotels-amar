@@ -17,6 +17,8 @@ def main():
 
     # باز کردن صفحه ورود
     driver.get('https://myst.mcth.ir/login.aspx')
+    
+    # ورود به سیستم
 
     login.login_to_site(driver)
     login.open_amar_page(driver)
