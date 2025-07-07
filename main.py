@@ -21,7 +21,7 @@ def main():
     # ورود به سیستم
     login.login_to_site(driver)
 
-    login.login_to_site(driver)
+    #  دریافت اطلاعات ثبت نشده از فایل یا اسکرپینگ
     login.open_amar_page(driver)
 
 if __name__ == "__main__":
