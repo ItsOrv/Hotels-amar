@@ -22,6 +22,8 @@ def main():
     login.login_to_site(driver)
 
     #  دریافت اطلاعات ثبت نشده از فایل یا اسکرپینگ
+    scraper.choose_date_file(driver)
+
     login.open_amar_page(driver)
 
 if __name__ == "__main__":
