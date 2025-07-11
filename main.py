@@ -27,5 +27,7 @@ def main():
     # رفتن به صفحه ثبت امار
     login.open_amar_page(driver)
 
+    # انتخاب روش ساخت اعداد رندوم
+
 if __name__ == "__main__":
     main()
