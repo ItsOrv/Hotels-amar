@@ -28,6 +28,7 @@ def main():
     login.open_amar_page(driver)
 
     # انتخاب روش ساخت اعداد رندوم
+    # شروع ثبت 
 
 if __name__ == "__main__":
     main()
