@@ -29,6 +29,7 @@ def main():
 
     # انتخاب روش ساخت اعداد رندوم
     # شروع ثبت 
+    registration.sabt()
 
 if __name__ == "__main__":
     main()
