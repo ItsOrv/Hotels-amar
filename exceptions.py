@@ -3,3 +3,4 @@ class LoginError(Exception):
     pass
 
 class RegistrationError(Exception):
+    """خطا در ثبت اطلاعات."""
