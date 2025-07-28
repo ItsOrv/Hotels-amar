@@ -3,3 +3,4 @@ def read_date_file(file_path):
         return [line.strip() for line in file.readlines()]
 
 
+def write_date_file(file_path, data):
