@@ -9,7 +9,7 @@ import algorithms
 def register_amar(driver):
     count = 0
     while True:
-        wait = WebDriverWait(driver, 10)
+        try:
         element = wait.until(EC.element_to_be_clickable((By.ID, "ctl00_ContentPlaceHolder1_lnk_register")))
         element.click()
 
