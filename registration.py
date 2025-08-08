@@ -15,8 +15,8 @@ def register_amar(driver):
             element.click()
 
             with open(DATE_FILE) as file:
-            lines = file.readlines()
-            if count < len(lines):
+                lines = file.readlines()
+                if count < len(lines):
                 line = lines[count].strip()
             else:
                 break
