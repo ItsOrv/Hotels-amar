@@ -18,8 +18,8 @@ def register_amar(driver):
                 lines = file.readlines()
                 if count < len(lines):
                     line = lines[count].strip()
-            else:
-                break
+                else:
+                    break
 
         eghamat_random, vorod_random, khoroj_random, otagh_random = algorithms.random_numbers(
             eghamat_min=1, eghamat_max=10,
