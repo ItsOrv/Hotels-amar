@@ -37,7 +37,7 @@ def register_amar(driver):
             input_element_2.send_keys(vorod_random)
 
             input_element_3 = wait.until(EC.visibility_of_element_located((By.XPATH, '/html/body/form/div[3]/div/div/div[9]/div[2]/div[3]/div/div[1]/div/div[3]/div[1]/div/div[7]/div[2]/input')))
-        submit_element.click()
+            input_element_3.clear()
         print(line)
         count += 1
         time.sleep(2)
