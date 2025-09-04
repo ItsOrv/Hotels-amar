@@ -44,3 +44,4 @@ def register_amar(driver):
             input_element.clear()
             input_element.send_keys(line)
             time.sleep(2)
+
