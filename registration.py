@@ -50,3 +50,4 @@ def register_amar(driver):
             print(line)
             count += 1
             time.sleep(2)
+        except Exception as error:
