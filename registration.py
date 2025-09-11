@@ -51,3 +51,5 @@ def register_amar(driver):
             count += 1
             time.sleep(2)
         except Exception as error:
+            print(f"An unexpected error occurred: {error}")
+            with open(DATE_FILE, 'a') as file_to_write:
