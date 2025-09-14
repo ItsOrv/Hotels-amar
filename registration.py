@@ -54,3 +54,4 @@ def register_amar(driver):
             print(f"An unexpected error occurred: {error}")
             with open(DATE_FILE, 'a') as file_to_write:
                 file_to_write.write(line + '\n')
+            continue
