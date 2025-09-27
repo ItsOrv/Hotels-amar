@@ -8,3 +8,4 @@ This project is designed to automate the process of registering random statistic
 
 - **Automated Data Entry:** The script logs into the website and navigates to the appropriate page to input statistical data.
 - **Random Data Generation:** Generates random values for different parameters (e.g., `eghamat`, `vorod`, `khoroj`, `otagh`) based on user-defined ranges and distributions.
+- **Date Handling:** Supports generating and handling dates in the format `1402/03/03` and ensures that data for all days within the specified range is processed.
