@@ -11,3 +11,4 @@ This project is designed to automate the process of registering random statistic
 - **Date Handling:** Supports generating and handling dates in the format `1402/03/03` and ensures that data for all days within the specified range is processed.
 
 ## Requirements
+
