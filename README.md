@@ -13,3 +13,5 @@ This project is designed to automate the process of registering random statistic
 ## Requirements
 
 To run this project, you need the following Python libraries:
+
+- `selenium`
