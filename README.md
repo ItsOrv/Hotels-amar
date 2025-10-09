@@ -19,3 +19,5 @@ To run this project, you need the following Python libraries:
 - `python-dateutil`
 
 You can install the required libraries using the following command:
+
+```bash
