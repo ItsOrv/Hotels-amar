@@ -10,3 +10,4 @@ def random_numbers(eghamat_min, eghamat_max, vorod_min, vorod_max, khoroj_min, k
     otagh_random = random.randint(otagh_min, otagh_max)
     print(f"اعداد تصادفی تولید شدند:")    
     return eghamat_random, vorod_random, khoroj_random, otagh_random
+
