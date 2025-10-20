@@ -11,3 +11,5 @@ def random_numbers(eghamat_min, eghamat_max, vorod_min, vorod_max, khoroj_min, k
     print(f"اعداد تصادفی تولید شدند:")    
     return eghamat_random, vorod_random, khoroj_random, otagh_random
 
+
+def distribute_random_numbers():
