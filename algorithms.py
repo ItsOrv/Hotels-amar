@@ -13,3 +13,4 @@ def random_numbers(eghamat_min, eghamat_max, vorod_min, vorod_max, khoroj_min, k
 
 
 def distribute_random_numbers():
+    """توزیع تصادفی اعداد در ماه."""
