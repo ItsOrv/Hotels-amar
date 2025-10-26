@@ -17,3 +17,4 @@ def distribute_random_numbers():
     # TODO: کد مربوطه را اینجا اضافه کنید.
     pass
 
+def auto_detect_numbers():
