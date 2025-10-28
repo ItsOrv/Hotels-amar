@@ -18,3 +18,5 @@ def distribute_random_numbers():
     pass
 
 def auto_detect_numbers():
+    """تشخیص خودکار اعداد."""
+    # TODO: کد مربوطه را اینجا اضافه کنید.
