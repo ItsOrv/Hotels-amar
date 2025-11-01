@@ -22,3 +22,5 @@ def auto_detect_numbers():
     # TODO: کد مربوطه را اینجا اضافه کنید.
     pass
 
+
+def choose_rand():
