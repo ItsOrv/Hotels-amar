@@ -24,3 +24,4 @@ def auto_detect_numbers():
 
 
 def choose_rand():
+    """
