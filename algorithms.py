@@ -25,3 +25,5 @@ def auto_detect_numbers():
 
 def choose_rand():
     """
+    انتخاب روش تولید اعداد تصادفی       
+    """
