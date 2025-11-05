@@ -27,3 +27,4 @@ def choose_rand():
     """
     انتخاب روش تولید اعداد تصادفی       
     """
+    choice = input(r"choose an option: 1- generate simple random number in range. \n2- generate Random distribution of random numbers in a certain range in the fixed sum of the month (1/2)").strip().lower()
