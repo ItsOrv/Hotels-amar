@@ -30,3 +30,4 @@ def choose_rand():
     choice = input(r"choose an option: 1- generate simple random number in range. \n2- generate Random distribution of random numbers in a certain range in the fixed sum of the month (1/2)").strip().lower()
     if choice == "1": 
         method = "rand"
+        eghamat_min = input("Enter eghamat min: ")
