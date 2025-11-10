@@ -31,3 +31,4 @@ def choose_rand():
     if choice == "1": 
         method = "rand"
         eghamat_min = input("Enter eghamat min: ")
+        eghamat_max = input("Enter eghamat maz: ")
