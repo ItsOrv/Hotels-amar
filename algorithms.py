@@ -34,3 +34,4 @@ def choose_rand():
         eghamat_max = input("Enter eghamat maz: ")
         vorod_min = input("Enter vorod min: ")
         vorod_max = input("Enter vorod max: ")
+        khoroj_min = input("Enter khoroj min: ")
