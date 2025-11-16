@@ -37,3 +37,4 @@ def choose_rand():
         khoroj_min = input("Enter khoroj min: ")
         khoroj_max = input("Enter khoroj max: ")
         otagh_min = input("Enter otagh min: ")
+        otagh_max = input("Enter otagh max: ")
