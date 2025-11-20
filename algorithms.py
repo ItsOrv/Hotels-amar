@@ -41,3 +41,4 @@ def choose_rand():
         return eghamat_min, eghamat_max, vorod_min, vorod_max, khoroj_min, khoroj_max, otagh_min, otagh_max
     if choice == "2":
         method = "norand"
+        auto_detect_numbers()
