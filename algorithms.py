@@ -42,3 +42,5 @@ def choose_rand():
     if choice == "2":
         method = "norand"
         auto_detect_numbers()
+        return method
+    else:
