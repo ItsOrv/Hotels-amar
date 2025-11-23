@@ -44,3 +44,4 @@ def choose_rand():
         auto_detect_numbers()
         return method
     else:
+        print("wrong answer")
