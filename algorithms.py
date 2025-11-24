@@ -45,3 +45,4 @@ def choose_rand():
         return method
     else:
         print("wrong answer")
+        return choose_rand() # ask again
