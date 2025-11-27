@@ -7,6 +7,7 @@ import time
 from config import DATE_FILE
 import algorithms
 
+eghamat_min, eghamat_max, vorod_min, vorod_max, khoroj_min, khoroj_max, otagh_min, otagh_max = algorithms.choose_rand()
 
 def register_amar(driver):
     count = 0
