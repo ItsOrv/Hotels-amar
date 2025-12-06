@@ -20,8 +20,7 @@ def register_amar(driver):
             with open(DATE_FILE) as file: 
                 lines = file.readlines()  
                 if count < len(lines):  
-                if count < len(lines):
-                    line = lines[count].strip()
+                    line = lines[count].strip()  
                 else:
                     break
 
