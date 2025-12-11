@@ -25,6 +25,7 @@ def register_amar(driver):
                     break  
             
             # random values
+            # اگر مقدار رندوم برابر با رندوم بود از فانکشن رندوم مقادیر رو بگیر و ریترن کن
             eghamat_random, vorod_random, khoroj_random, otagh_random = algorithms.random_numbers(
                 eghamat_min=1, eghamat_max=10,
                 vorod_min=1, vorod_max=5,
