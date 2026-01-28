@@ -76,6 +76,8 @@ def register_amar(driver):
             input_element = wait.until(EC.visibility_of_element_located((By.XPATH, '/html/body/form/div[3]/div/div/div[9]/div[2]/div[3]/div/div[1]/div/div[3]/div[1]/div/div[3]/div/input')))
             input_element.clear()   
             input_element.send_keys(line)  
+            time.sleep(3)
+            
 
             input_element_2 = wait.until(EC.visibility_of_element_located((By.XPATH, '/html/body/form/div[3]/div/div/div[9]/div[2]/div[3]/div/div[1]/div/div[3]/div[1]/div/div[7]/div[1]/input')))
             input_element_2.clear()
