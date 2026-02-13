@@ -89,7 +89,6 @@ def register_amar(driver):
             count += 1
 
             # wait for new sabt
-            input_element_3.clear()
             input_element_3.send_keys(khoroj_random)
 
             input_element = wait.until(EC.visibility_of_element_located((By.XPATH, '/html/body/form/div[3]/div/div/div[9]/div[2]/div[3]/div/div[1]/div/div[3]/div[1]/div/div[3]/div/input')))
