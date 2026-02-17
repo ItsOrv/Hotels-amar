@@ -89,7 +89,6 @@ def register_amar(driver):
             count += 1
 
             # wait for new sabt
-            input_element.clear()
             input_element.send_keys(line)
             time.sleep(2)
 
