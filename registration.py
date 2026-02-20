@@ -92,7 +92,6 @@ def register_amar(driver):
             time.sleep(2)
 
             # add error lines to date file to sabt them again
-            submit_element.click()
             print(line)
             count += 1
             time.sleep(2)
