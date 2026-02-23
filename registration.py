@@ -92,7 +92,6 @@ def register_amar(driver):
             time.sleep(2)
 
             # add error lines to date file to sabt them again
-            time.sleep(2)
         except Exception as error:
             print(f"An unexpected error occurred: {error}")
             with open(DATE_FILE, 'a') as file_to_write:
