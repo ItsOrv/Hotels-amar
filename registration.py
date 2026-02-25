@@ -97,3 +97,4 @@ def register_amar(driver):
             with open(DATE_FILE, 'a') as file_to_write:
                 file_to_write.write(line + '\n')
             continue
+
