@@ -6,5 +6,6 @@ CHROMIUM_PATH = "/usr/bin/google-chrome-stable"
 
 # تنظیمات مسیر فایل‌ها
 DATE_FILE = os.path.join(os.getcwd(), "date.txt")
+LOG_FILE = os.path.join(os.getcwd(), "logs", "app.log")
 
 DEFAULT_WAIT_TIME = 10
