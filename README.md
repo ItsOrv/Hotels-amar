@@ -14,8 +14,8 @@ This project is designed to automate the process of registering random statistic
 
 To run this project, you need the following Python libraries:
 
-- `selenium`
-- `webdriver-manager`
+- `selenium==4.11.2`
+- `webdriver-manager==3.8.6`
 - `python-dateutil`
 
 You can install the required libraries using the following command:
