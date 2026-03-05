@@ -16,7 +16,7 @@ To run this project, you need the following Python libraries:
 
 - `selenium==4.11.2`
 - `webdriver-manager==3.8.6`
-- `python-dateutil`
+- `python-dateutil==2.8.2`
 
 You can install the required libraries using the following command:
 
