@@ -26,3 +26,5 @@ pip install -r requirements.txt
 
 ## Installation and Usage
 
+1. **Clone the Repository:**
+
