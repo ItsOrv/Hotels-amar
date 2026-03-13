@@ -29,3 +29,5 @@ pip install -r requirements.txt
 1. **Clone the Repository:**
 
    ```bash
+   git clone https://github.com/ItsOrv/Hotels-amar.git
+   cd Hotels-amar
