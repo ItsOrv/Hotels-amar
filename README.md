@@ -31,3 +31,4 @@ pip install -r requirements.txt
    ```bash
    git clone https://github.com/ItsOrv/Hotels-amar.git
    cd Hotels-amar
+   ```
