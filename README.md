@@ -33,3 +33,5 @@ pip install -r requirements.txt
    cd Hotels-amar
    ```
 
+2. **Set Up a Virtual Environment:**
+
