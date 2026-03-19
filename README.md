@@ -35,3 +35,4 @@ pip install -r requirements.txt
 
 2. **Set Up a Virtual Environment:**
 
+   ```bash
