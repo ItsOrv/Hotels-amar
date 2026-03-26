@@ -42,3 +42,4 @@ pip install -r requirements.txt
 
 3. **Install Requirements:**
 
+   ```bash
