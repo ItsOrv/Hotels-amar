@@ -53,3 +53,5 @@ pip install -r requirements.txt
    ```
 
    Follow the prompts to enter the Email, number, captcha, and code for login. The script will then proceed to input the generated statistics into the website.
+
+## Future Updates
