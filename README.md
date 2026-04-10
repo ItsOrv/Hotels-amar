@@ -56,3 +56,5 @@ pip install -r requirements.txt
 
 ## Future Updates
 
+### Telegram Bot Integration
+
