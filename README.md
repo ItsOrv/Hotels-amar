@@ -58,3 +58,4 @@ pip install -r requirements.txt
 
 ### Telegram Bot Integration
 
+In future updates, I plan to integrate a Telegram bot to manage and monitor the registration process. The bot will allow you to:
