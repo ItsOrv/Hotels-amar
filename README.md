@@ -61,3 +61,4 @@ pip install -r requirements.txt
 In future updates, I plan to integrate a Telegram bot to manage and monitor the registration process. The bot will allow you to:
 
 - **Start/Stop the Data Entry Process:** Control the execution of the script via Telegram commands.
+- **Receive Updates and Logs:** Get real-time updates and logs about the data entry process.
