@@ -68,3 +68,4 @@ In future updates, I plan to integrate a Telegram bot to manage and monitor the 
 We will also be adding Docker support to simplify the deployment and management of the project. The Docker setup will include:
 
 - **Docker Compose Configuration:** For setting up the environment and dependencies.
+- **Automated Deployment:** A streamlined process to deploy the project in a Docker container, making it easier to run and manage.
