@@ -72,3 +72,5 @@ We will also be adding Docker support to simplify the deployment and management 
 
 ## Disclaimer
 
+**This project is intended for testing and educational purposes only.** The use of this script and the interaction with any websites or services is at your own risk. The author does not take any responsibility for any potential issues or damages that may arise from the use of this software. 
+
