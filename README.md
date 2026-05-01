@@ -78,3 +78,4 @@ By using this project, you acknowledge that you understand the risks involved an
 
 ## Contributing
 
+Contributions to the project are welcome! Please submit a pull request or open an issue to discuss improvements or report bugs.
