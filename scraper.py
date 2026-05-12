@@ -5,8 +5,8 @@ from selenium.webdriver.support import expected_conditions as EC
 
 
 def choose_date_file():
-    choice = input("Do you want to use existing date.txt file? (y/n) ").strip().lower()
-    if choice == "y":
+    """
+    انتخاب استفاده از فایل date.txt یا شروع اسکرپر تاریخ.
         return
     elif choice == "n":
         return
