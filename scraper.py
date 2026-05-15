@@ -8,6 +8,8 @@ def choose_date_file():
     """
     انتخاب استفاده از فایل date.txt یا شروع اسکرپر تاریخ.
     """
+    choice = input(r"choose an option: \n Do you want to use existing date.txt file? (y/n)").strip().lower()
+    if choice == "y": 
         return
     elif choice == "n":
         return
