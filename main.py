@@ -29,7 +29,7 @@ def main():
 
     # انتخاب روش ساخت اعداد رندوم
     # شروع ثبت
-    registration.sabt()
+    registration.register_amar(driver)
 
 if __name__ == "__main__":
     main()
