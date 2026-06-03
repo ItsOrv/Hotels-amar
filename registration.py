@@ -3,6 +3,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 import time
 from config import DATE_FILE
+from data_handler import read_date_file, write_date_file
 import algorithms
 
 
