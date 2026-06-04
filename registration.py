@@ -9,8 +9,8 @@ import algorithms
 
 def register_amar(driver):
     """ثبت آمار در سایت."""
-    count = 0
-    while True:
+    dates = read_date_file(DATE_FILE)
+    if not dates:
         line = None
         try:
             wait = WebDriverWait(driver, 10)
