@@ -12,6 +12,7 @@ def register_amar(driver):
     dates = read_date_file(DATE_FILE)
     if not dates:
         print("date file is empty, nothing to register")
+        return
         try:
             wait = WebDriverWait(driver, 10)
             element = wait.until(EC.element_to_be_clickable((By.ID, "ctl00_ContentPlaceHolder1_lnk_register"))) 
