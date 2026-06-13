@@ -18,6 +18,7 @@ def register_amar(driver):
     open(DATE_FILE, "w").close()
 
     failed = []
+    for line in dates:
         try:
             wait = WebDriverWait(driver, 10)
             element = wait.until(EC.element_to_be_clickable((By.ID, "ctl00_ContentPlaceHolder1_lnk_register"))) 
