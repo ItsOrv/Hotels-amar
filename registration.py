@@ -24,8 +24,6 @@ def register_amar(driver):
             element = wait.until(EC.element_to_be_clickable((By.ID, "ctl00_ContentPlaceHolder1_lnk_register")))
             element.click()
 
-                if count < len(lines):  
-                    line = lines[count].strip()  
                 else:
                     break  
             
