@@ -24,8 +24,6 @@ def register_amar(driver):
             element = wait.until(EC.element_to_be_clickable((By.ID, "ctl00_ContentPlaceHolder1_lnk_register")))
             element.click()
 
-            
-            # random values
             # اگر مقدار رندوم برابر با رندوم بود از فانکشن رندوم مقادیر رو بگیر و ریترن کن
             
             eghamat_random, vorod_random, khoroj_random, otagh_random = algorithms.random_numbers(
