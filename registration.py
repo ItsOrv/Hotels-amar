@@ -24,7 +24,6 @@ def register_amar(driver):
             element = wait.until(EC.element_to_be_clickable((By.ID, "ctl00_ContentPlaceHolder1_lnk_register")))
             element.click()
 
-            
             eghamat_random, vorod_random, khoroj_random, otagh_random = algorithms.random_numbers(
             eghamat_min=1,
             eghamat_max=10,
@@ -84,7 +83,6 @@ def register_amar(driver):
             close_element = wait.until(EC.element_to_be_clickable((By.XPATH, '/html/body/form/div[3]/div[2]/div/input')))
             close_element.click()
             print(line)
-            count += 1
 
             # wait for new sabt
             time.sleep(2)
