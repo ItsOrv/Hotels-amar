@@ -86,7 +86,6 @@ def register_amar(driver):
 
             # wait for new sabt
             time.sleep(2)
-            # add error lines to date file to sabt them again
         except Exception as error:
             print(f"An unexpected error occurred: {error}")
             if line:
