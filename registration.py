@@ -87,8 +87,9 @@ def register_amar(driver):
             # wait for new sabt
             time.sleep(2)
         except Exception as error:
+            # keep the row so it gets retried on the next run instead of being lost
             print(f"An unexpected error occurred: {error}")
-            if line:
+            failed.append(line)
                 with open(DATE_FILE, 'a') as file_to_write:
                     file_to_write.write(line + '\n')
             continue
