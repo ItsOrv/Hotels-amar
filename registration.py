@@ -90,6 +90,6 @@ def register_amar(driver):
             # keep the row so it gets retried on the next run instead of being lost
             print(f"An unexpected error occurred: {error}")
             failed.append(line)
-                    file_to_write.write(line + '\n')
             continue
 
+    if failed:
