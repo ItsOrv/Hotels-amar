@@ -94,3 +94,4 @@ def register_amar(driver):
 
     if failed:
         write_date_file(DATE_FILE, failed)
+
