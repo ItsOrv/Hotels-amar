@@ -13,7 +13,6 @@ def register_amar(driver):
     dates = read_date_file(DATE_FILE)
     if not dates:
         raise RegistrationError("date file is empty, nothing to register")
-        return
 
     # the date file is the work queue: clear it now and put back only the rows that fail
     open(DATE_FILE, "w").close()
