@@ -4,8 +4,7 @@ def choose_date_file():
     """
     choice = input(r"choose an option: \n Do you want to use existing date.txt file? (y/n)").strip().lower()
     if choice == "y":
-        method = "rand"
-        return
+        return True
     if choice == "n":
         method = "trand"
         return
