@@ -6,7 +6,7 @@ def choose_date_file():
     if choice == "y":
         return True
     if choice == "n":
-        method = "trand"
+        return False
         return
     else:
         print("wrong answer")
