@@ -7,8 +7,8 @@ def choose_date_file():
         return True
     if choice == "n":
         return False
-        return
-    else:
+    print("wrong answer")
+    return choose_date_file()  # ask again
         print("wrong answer")
         return choose_date_file() # ask again
 
