@@ -9,7 +9,6 @@ def choose_date_file():
         return False
     print("wrong answer")
     return choose_date_file()  # ask again
-        print("wrong answer")
         return choose_date_file() # ask again
 
 
