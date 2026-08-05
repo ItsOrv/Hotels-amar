@@ -5,3 +5,5 @@ current flow (simple random + existing date.txt), they are just unfinished.
 
 ## Random number generation
 
+- `algorithms.choose_rand` option 2 (random distribution over a fixed monthly
+  total) calls `auto_detect_numbers`, which is an empty stub. Implement the
