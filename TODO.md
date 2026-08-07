@@ -8,3 +8,5 @@ current flow (simple random + existing date.txt), they are just unfinished.
 - `algorithms.choose_rand` option 2 (random distribution over a fixed monthly
   total) calls `auto_detect_numbers`, which is an empty stub. Implement the
   distribution logic or drop the option.
+- `algorithms.distribute_random_numbers` and `algorithms.auto_detect_numbers`
+  are still empty placeholders.
