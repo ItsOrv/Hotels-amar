@@ -11,3 +11,4 @@ current flow (simple random + existing date.txt), they are just unfinished.
 - `algorithms.distribute_random_numbers` and `algorithms.auto_detect_numbers`
   are still empty placeholders.
 - `choose_rand` returns the ranges as strings from `input()`. Once it is wired
+  back into `register_amar`, convert them to int and actually use them instead
