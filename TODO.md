@@ -12,3 +12,5 @@ current flow (simple random + existing date.txt), they are just unfinished.
   are still empty placeholders.
 - `choose_rand` returns the ranges as strings from `input()`. Once it is wired
   back into `register_amar`, convert them to int and actually use them instead
+  of the hardcoded ranges.
+
