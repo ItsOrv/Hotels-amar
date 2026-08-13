@@ -14,3 +14,4 @@ current flow (simple random + existing date.txt), they are just unfinished.
   back into `register_amar`, convert them to int and actually use them instead
   of the hardcoded ranges.
 
+## Date scraping
