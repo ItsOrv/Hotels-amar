@@ -15,3 +15,5 @@ current flow (simple random + existing date.txt), they are just unfinished.
   of the hardcoded ranges.
 
 ## Date scraping
+
+- `scraper.choose_date_file` only asks the y/n question and returns the choice.
