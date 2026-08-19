@@ -19,3 +19,5 @@ current flow (simple random + existing date.txt), they are just unfinished.
 - `scraper.choose_date_file` only asks the y/n question and returns the choice.
   The "n" path is supposed to scrape the dates instead of reading date.txt, but
   there is no scraper yet. Build it and have `main` act on the returned choice.
+
+## Logging
