@@ -24,3 +24,4 @@ current flow (simple random + existing date.txt), they are just unfinished.
 
 - `config.LOG_FILE` is defined but nothing writes to it. Set up real logging and
   replace the `print` calls in registration/algorithms.
+
