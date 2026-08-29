@@ -29,3 +29,5 @@ current flow (simple random + existing date.txt), they are just unfinished.
 
 - `utils.generate_random_numbers` is unused. Either use it or remove utils.py.
 
+## From the README
+
