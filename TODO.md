@@ -32,3 +32,4 @@ current flow (simple random + existing date.txt), they are just unfinished.
 ## From the README
 
 - Telegram bot to start/stop and report progress.
+- Docker / docker-compose setup.
