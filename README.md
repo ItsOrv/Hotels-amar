@@ -1,6 +1,7 @@
 # Automatic Random Statistics Registration
 
 A Selenium-based automation script that logs into Iran's Hotel Management System
+(`myst.mcth.ir`) and submits the daily hotel statistics report for a list of
 
 ## Overview
 
