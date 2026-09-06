@@ -2,6 +2,8 @@
 
 A Selenium-based automation script that logs into Iran's Hotel Management System
 (`myst.mcth.ir`) and submits the daily hotel statistics report for a list of
+dates, filling each form with random but realistic values.
+
 
 ## Overview
 
