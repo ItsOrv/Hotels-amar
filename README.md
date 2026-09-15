@@ -14,6 +14,7 @@ dates, filling each form with random but realistic values.
 The daily statistics form on the portal has to be filled in by hand, one day at
 a time. This script automates that: it reads a queue of dates, and for each one
 it opens the registration form, generates random values for every field, types
+them in, and submits.
 
 ## Features
 
