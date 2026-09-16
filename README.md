@@ -16,7 +16,8 @@ a time. This script automates that: it reads a queue of dates, and for each one
 it opens the registration form, generates random values for every field, types
 them in, and submits.
 
-## Features
+The numbers it enters (`eghamat` / occupancy, `vorod` / check-ins,
+`khoroj` / check-outs, `otagh` / rooms) are random within fixed ranges, so the
 
 - **Automated Data Entry:** The script logs into the website and navigates to the appropriate page to input statistical data.
 - **Random Data Generation:** Generates random values for different parameters (e.g., `eghamat`, `vorod`, `khoroj`, `otagh`) based on user-defined ranges and distributions.
