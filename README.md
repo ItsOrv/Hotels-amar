@@ -18,6 +18,7 @@ them in, and submits.
 
 The numbers it enters (`eghamat` / occupancy, `vorod` / check-ins,
 `khoroj` / check-outs, `otagh` / rooms) are random within fixed ranges, so the
+result looks like plausible day-to-day activity rather than constant values.
 
 - **Automated Data Entry:** The script logs into the website and navigates to the appropriate page to input statistical data.
 - **Random Data Generation:** Generates random values for different parameters (e.g., `eghamat`, `vorod`, `khoroj`, `otagh`) based on user-defined ranges and distributions.
