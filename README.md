@@ -21,8 +21,8 @@ The numbers it enters (`eghamat` / occupancy, `vorod` / check-ins,
 result looks like plausible day-to-day activity rather than constant values.
 
 ## How it works
-- **Random Data Generation:** Generates random values for different parameters (e.g., `eghamat`, `vorod`, `khoroj`, `otagh`) based on user-defined ranges and distributions.
-- **Date Handling:** Supports generating and handling dates in the format `1402/03/03` and ensures that data for all days within the specified range is processed.
+
+1. **Login** — Chrome opens the login page; you are prompted in the terminal for
 
 ## Requirements
 
