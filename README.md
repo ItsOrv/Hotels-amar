@@ -23,6 +23,7 @@ result looks like plausible day-to-day activity rather than constant values.
 ## How it works
 
 1. **Login** — Chrome opens the login page; you are prompted in the terminal for
+   email, phone number, captcha, and the verification code.
 
 ## Requirements
 
