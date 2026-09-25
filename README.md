@@ -26,6 +26,7 @@ result looks like plausible day-to-day activity rather than constant values.
    email, phone number, captcha, and the verification code.
 2. **Date queue** — dates to register are read from `date.txt`, one per line, in
    the format `1402/03/03`.
+3. **Registration** — for each date the script opens the form, fills in random
 
 ## Requirements
 
