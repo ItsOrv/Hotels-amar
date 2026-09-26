@@ -27,6 +27,8 @@ result looks like plausible day-to-day activity rather than constant values.
 2. **Date queue** — dates to register are read from `date.txt`, one per line, in
    the format `1402/03/03`.
 3. **Registration** — for each date the script opens the form, fills in random
+   values, sets the date, and submits.
+4. **Retry on failure** — `date.txt` acts as the work queue. It is cleared at the
 
 ## Requirements
 
