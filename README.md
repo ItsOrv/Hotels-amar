@@ -29,6 +29,7 @@ result looks like plausible day-to-day activity rather than constant values.
 3. **Registration** — for each date the script opens the form, fills in random
    values, sets the date, and submits.
 4. **Retry on failure** — `date.txt` acts as the work queue. It is cleared at the
+   start of a run, and any rows that fail are written back so the next run
 
 ## Requirements
 
