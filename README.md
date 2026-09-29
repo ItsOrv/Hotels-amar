@@ -30,6 +30,7 @@ result looks like plausible day-to-day activity rather than constant values.
    values, sets the date, and submits.
 4. **Retry on failure** — `date.txt` acts as the work queue. It is cleared at the
    start of a run, and any rows that fail are written back so the next run
+   retries only those.
 
 ## Requirements
 
