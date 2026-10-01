@@ -32,6 +32,8 @@ result looks like plausible day-to-day activity rather than constant values.
    start of a run, and any rows that fail are written back so the next run
    retries only those.
 
+## Project structure
+
 ## Requirements
 
 To run this project, you need the following Python libraries:
