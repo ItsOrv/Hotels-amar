@@ -34,6 +34,8 @@ result looks like plausible day-to-day activity rather than constant values.
 
 ## Project structure
 
+| File              | Responsibility                                              |
+| ----------------- | ----------------------------------------------------------- |
 
 ## Requirements
 
