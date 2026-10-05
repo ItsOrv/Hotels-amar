@@ -36,6 +36,7 @@ result looks like plausible day-to-day activity rather than constant values.
 
 | File              | Responsibility                                              |
 | ----------------- | ----------------------------------------------------------- |
+| `main.py`         | Entry point — wires up the browser and the steps below      |
 
 ## Requirements
 
