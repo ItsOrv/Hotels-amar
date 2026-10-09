@@ -40,6 +40,7 @@ result looks like plausible day-to-day activity rather than constant values.
 | `config.py`       | Paths (ChromeDriver, Chromium, `date.txt`, log file)        |
 | `login.py`        | Logs into the portal and opens the statistics page          |
 | `registration.py` | Fills and submits the daily form for each date              |
+| `algorithms.py`   | Random number generation                                   |
 
 ## Requirements
 
