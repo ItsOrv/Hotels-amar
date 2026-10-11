@@ -41,6 +41,8 @@ result looks like plausible day-to-day activity rather than constant values.
 | `login.py`        | Logs into the portal and opens the statistics page          |
 | `registration.py` | Fills and submits the daily form for each date              |
 | `algorithms.py`   | Random number generation                                   |
+| `scraper.py`      | Asks whether to use `date.txt` or scrape dates *(WIP)*      |
+| `data_handler.py` | Reads/writes the `date.txt` queue                           |
 
 ## Requirements
 
