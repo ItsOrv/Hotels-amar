@@ -43,6 +43,7 @@ result looks like plausible day-to-day activity rather than constant values.
 | `algorithms.py`   | Random number generation                                   |
 | `scraper.py`      | Asks whether to use `date.txt` or scrape dates *(WIP)*      |
 | `data_handler.py` | Reads/writes the `date.txt` queue                           |
+| `exceptions.py`   | `LoginError`, `RegistrationError`                           |
 
 ## Requirements
 
