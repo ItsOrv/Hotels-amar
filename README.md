@@ -47,7 +47,7 @@ result looks like plausible day-to-day activity rather than constant values.
 
 ## Requirements
 
-To run this project, you need the following Python libraries:
+- Python 3.10+
 
 - `selenium==4.11.2`
 - `webdriver-manager==3.8.6`
