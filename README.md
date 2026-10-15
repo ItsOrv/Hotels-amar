@@ -48,8 +48,8 @@ result looks like plausible day-to-day activity rather than constant values.
 ## Requirements
 
 - Python 3.10+
-
-- `selenium==4.11.2`
+- Google Chrome / Chromium and a matching ChromeDriver
+- Python libraries:
 - `webdriver-manager==3.8.6`
 - `python-dateutil==2.8.2`
 
