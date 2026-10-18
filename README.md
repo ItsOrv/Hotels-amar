@@ -51,8 +51,8 @@ result looks like plausible day-to-day activity rather than constant values.
 - Google Chrome / Chromium and a matching ChromeDriver
 - Python libraries:
   - `selenium==4.11.2`
-- `python-dateutil==2.8.2`
-
+  - `webdriver-manager==3.8.6`
+  - `python-dateutil==2.8.2`
 You can install the required libraries using the following command:
 
 ```bash
