@@ -53,8 +53,6 @@ result looks like plausible day-to-day activity rather than constant values.
   - `selenium==4.11.2`
   - `webdriver-manager==3.8.6`
   - `python-dateutil==2.8.2`
-
-```bash
 pip install -r requirements.txt
 ```
 
