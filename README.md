@@ -56,14 +56,14 @@ result looks like plausible day-to-day activity rather than constant values.
 
 ## Installation and Usage
 
-1. **Clone the Repository:**
+1. **Clone the repository:**
 
    ```bash
    git clone https://github.com/ItsOrv/Hotels-amar.git
    cd Hotels-amar
    ```
 
-2. **Set Up a Virtual Environment:**
+2. **Set up a virtual environment:**
 
    ```bash
    python -m venv venv
