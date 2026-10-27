@@ -70,7 +70,7 @@ result looks like plausible day-to-day activity rather than constant values.
    source venv/bin/activate  # On Windows use `venv\Scripts\activate`
    ```
 
-3. **Install Requirements:**
+3. **Install requirements:**
 
    ```bash
    pip install -r requirements.txt
