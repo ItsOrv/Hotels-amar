@@ -76,7 +76,8 @@ result looks like plausible day-to-day activity rather than constant values.
    pip install -r requirements.txt
    ```
 
-4. **Run the Script:**
+4. **Configure paths** — edit `config.py` so `CHROMEDRIVER_PATH` and
+   `CHROMIUM_PATH` point at your local Chrome/ChromeDriver install.
 
    ```bash
    python main.py
