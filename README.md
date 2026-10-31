@@ -79,6 +79,7 @@ result looks like plausible day-to-day activity rather than constant values.
 4. **Configure paths** — edit `config.py` so `CHROMEDRIVER_PATH` and
    `CHROMIUM_PATH` point at your local Chrome/ChromeDriver install.
 
+5. **Add dates** — create a `date.txt` file in the project root with one date
 
    ```bash
    python main.py
