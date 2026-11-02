@@ -80,6 +80,8 @@ result looks like plausible day-to-day activity rather than constant values.
    `CHROMIUM_PATH` point at your local Chrome/ChromeDriver install.
 
 5. **Add dates** — create a `date.txt` file in the project root with one date
+   per line (e.g. `1402/03/03`).
+
 
    ```bash
    python main.py
