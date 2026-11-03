@@ -82,6 +82,7 @@ result looks like plausible day-to-day activity rather than constant values.
 5. **Add dates** — create a `date.txt` file in the project root with one date
    per line (e.g. `1402/03/03`).
 
+6. **Run the script:**
 
    ```bash
    python main.py
