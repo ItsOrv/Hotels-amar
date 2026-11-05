@@ -88,7 +88,8 @@ result looks like plausible day-to-day activity rather than constant values.
    python main.py
    ```
 
-   Follow the prompts to enter the Email, number, captcha, and code for login. The script will then proceed to input the generated statistics into the website.
+   Follow the terminal prompts to enter the email, number, captcha, and
+   verification code. The script then registers the statistics for each date.
 
 ## Future Updates
 
