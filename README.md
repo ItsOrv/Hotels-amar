@@ -93,7 +93,7 @@ result looks like plausible day-to-day activity rather than constant values.
 
 ## Future Updates
 
-### Telegram Bot Integration
+- **Telegram bot integration** — start/stop the process and receive progress
 
 In future updates, I plan to integrate a Telegram bot to manage and monitor the registration process. The bot will allow you to:
 
