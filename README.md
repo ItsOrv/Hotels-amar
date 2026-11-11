@@ -97,6 +97,7 @@ result looks like plausible day-to-day activity rather than constant values.
   updates and logs via Telegram commands.
 - **Docker setup** — a `docker-compose` configuration for easier deployment.
 - **Real logging** — `config.LOG_FILE` is defined but not yet used; replace the
+  `print` calls with proper logging.
 
 In future updates, I plan to integrate a Telegram bot to manage and monitor the registration process. The bot will allow you to:
 
