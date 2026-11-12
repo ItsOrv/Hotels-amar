@@ -98,6 +98,8 @@ result looks like plausible day-to-day activity rather than constant values.
 - **Docker setup** — a `docker-compose` configuration for easier deployment.
 - **Real logging** — `config.LOG_FILE` is defined but not yet used; replace the
   `print` calls with proper logging.
+- **Date scraper** — let the script scrape pending dates instead of relying on a
+  hand-written `date.txt`.
 
 In future updates, I plan to integrate a Telegram bot to manage and monitor the registration process. The bot will allow you to:
 
