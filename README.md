@@ -101,7 +101,7 @@ result looks like plausible day-to-day activity rather than constant values.
 - **Date scraper** — let the script scrape pending dates instead of relying on a
   hand-written `date.txt`.
 
-In future updates, I plan to integrate a Telegram bot to manage and monitor the registration process. The bot will allow you to:
+See [TODO.md](TODO.md) for the full list of unfinished pieces.
 
 - **Start/Stop the Data Entry Process:** Control the execution of the script via Telegram commands.
 - **Receive Updates and Logs:** Get real-time updates and logs about the data entry process.
