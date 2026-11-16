@@ -102,7 +102,6 @@ result looks like plausible day-to-day activity rather than constant values.
   hand-written `date.txt`.
 
 See [TODO.md](TODO.md) for the full list of unfinished pieces.
-- **Receive Updates and Logs:** Get real-time updates and logs about the data entry process.
 
 ### Docker Setup
 
