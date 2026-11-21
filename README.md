@@ -102,7 +102,6 @@ result looks like plausible day-to-day activity rather than constant values.
   hand-written `date.txt`.
 
 See [TODO.md](TODO.md) for the full list of unfinished pieces.
-We will also be adding Docker support to simplify the deployment and management of the project. The Docker setup will include:
 
 - **Docker Compose Configuration:** For setting up the environment and dependencies.
 - **Automated Deployment:** A streamlined process to deploy the project in a Docker container, making it easier to run and manage.
