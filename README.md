@@ -106,8 +106,8 @@ See [TODO.md](TODO.md) for the full list of unfinished pieces.
 ## Disclaimer
 
 **This project is intended for testing and educational purposes only.** It
-
-By using this project, you acknowledge that you understand the risks involved and agree to use it responsibly and in accordance with any relevant terms and conditions of the websites or services involved.
+submits randomly generated data into a real web portal; do not point it at any
+system you are not explicitly authorized to use. Use of this script is at your
 
 ## Contributing
 
