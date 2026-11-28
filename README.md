@@ -108,6 +108,7 @@ See [TODO.md](TODO.md) for the full list of unfinished pieces.
 **This project is intended for testing and educational purposes only.** It
 submits randomly generated data into a real web portal; do not point it at any
 system you are not explicitly authorized to use. Use of this script is at your
+own risk — the author takes no responsibility for any issues or damages arising
 
 ## Contributing
 
