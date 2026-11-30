@@ -109,6 +109,8 @@ See [TODO.md](TODO.md) for the full list of unfinished pieces.
 submits randomly generated data into a real web portal; do not point it at any
 system you are not explicitly authorized to use. Use of this script is at your
 own risk — the author takes no responsibility for any issues or damages arising
+from its use. By using it you agree to act responsibly and in accordance with
+the terms and conditions of any service involved.
 
 ## Contributing
 
