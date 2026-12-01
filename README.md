@@ -114,4 +114,4 @@ the terms and conditions of any service involved.
 
 ## Contributing
 
-Contributions to the project are welcome! Please submit a pull request or open an issue to discuss improvements or report bugs.
+Contributions are welcome! Please open an issue to discuss improvements or
