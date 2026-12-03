@@ -115,3 +115,4 @@ the terms and conditions of any service involved.
 ## Contributing
 
 Contributions are welcome! Please open an issue to discuss improvements or
+report bugs, or submit a pull request.
